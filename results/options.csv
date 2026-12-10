@@ -1,0 +1,10 @@
+group,option,requirement,detail
+"1 member(s), 1 room, median income 1,845,964","Higher income (any source: wages, second earner, transfers)",income +6% in real terms,4.0 years at real wage growth 2025-08 to 2026-08 (+1.5% a year); never at average real wage growth 2023-08 to 2026-08 (-0.1% a year)
+"1 member(s), 1 room, median income 1,845,964","Lower listed rents (more supply, slower rent growth)",rents -6% in real terms,1.8 years at the observed real change of -3.2% a year
+"1 member(s), 1 room, median income 1,845,964","Cheaper area (Comuna 9, lowest 1 room rent)","rent 519,608, burden 28%","required income 1,732,027"
+"1 member(s), 1 room, median income 1,845,964",Rent subsidy (transfer covering rent above 30% of income),"33,426 a month for this household","all renter households, size-matched units: 1,501,312,972,888 a year"
+"3 or more member(s), 3 rooms, median income 2,986,118","Higher income (any source: wages, second earner, transfers)",income +39% in real terms,22.8 years at real wage growth 2025-08 to 2026-08 (+1.5% a year); never at average real wage growth 2023-08 to 2026-08 (-0.1% a year)
+"3 or more member(s), 3 rooms, median income 2,986,118","Lower listed rents (more supply, slower rent growth)",rents -28% in real terms,10.1 years at the observed real change of -3.2% a year
+"3 or more member(s), 3 rooms, median income 2,986,118","Cheaper area (Comuna 8, lowest 3 rooms rent)","rent 887,946, burden 30%","required income 2,959,820"
+"3 or more member(s), 3 rooms, median income 2,986,118","Smaller unit (2 rooms, city average)","rent 800,094, burden 27%","required income 2,666,980"
+"3 or more member(s), 3 rooms, median income 2,986,118",Rent subsidy (transfer covering rent above 30% of income),"352,462 a month for this household","all renter households, size-matched units: 1,501,312,972,888 a year"

@@ -1,0 +1,9 @@
+group,combination,rent,income,subsidy,years,burden_after_subsidy,remaining_monthly_gap
+"1 member(s), 1 room, median income 1,845,964","A. Income grows +1.5% and rents change -3.2% a year (real, observed)",563836.7337,1879455.7791,0.0000,1.2379,0.3000,0.0000
+"1 member(s), 1 room, median income 1,845,964","B. Move to Comuna 9 (cheapest for 1 room), then the same trends",519608.0000,1845964.0849,0.0000,0.0000,0.2815,0.0000
+"1 member(s), 1 room, median income 1,845,964",C. Subsidy covers the rest today,587215.0000,1845964.0849,33425.7745,0.0000,0.3000,0.0000
+"1 member(s), 1 room, median income 1,845,964","D. 3 years of the same trends, subsidy for the rest",532154.4804,1928181.4999,0.0000,3.0000,0.2760,0.0000
+"3 or more member(s), 3 rooms, median income 2,986,118","A. Income grows +1.5% and rents change -3.2% a year (real, observed)",991825.0175,3306083.3916,0.0000,7.0078,0.3000,0.0000
+"3 or more member(s), 3 rooms, median income 2,986,118","B. Move to Comuna 8 (cheapest for 3 rooms), then the same trends",887946.0000,2986118.3726,0.0000,0.0000,0.2974,0.0000
+"3 or more member(s), 3 rooms, median income 2,986,118",C. Subsidy covers the rest today,1248298.0000,2986118.3726,352462.4882,0.0000,0.3000,0.0000
+"3 or more member(s), 3 rooms, median income 2,986,118","D. 3 years of the same trends, subsidy for the rest",1131250.6895,3119117.1322,195515.5498,3.0000,0.3000,0.0000

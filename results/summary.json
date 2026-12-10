@@ -1,0 +1,120 @@
+{
+  "downloaded_on": "2026-12-10",
+  "downloads": {
+    "rent": {
+      "url": "https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/11/ir_2026_2071.pdf",
+      "file": "ir_2026_2071.pdf",
+      "downloaded_at": "2026-12-10T22:39:40+00:00",
+      "bytes": 1270056,
+      "sha256": "4a39068695229a565d5dfcdd89b3aca930c6c27aa2fbcff91e4cf48da6ffff3a"
+    },
+    "eph": {
+      "url": "https://www.indec.gob.ar/ftp/cuadros/menusuperior/eph/EPH_usu_2_Trim_2026_txt.zip",
+      "file": "EPH_usu_2_Trim_2026_txt.zip",
+      "downloaded_at": "2026-12-10T22:39:41+00:00",
+      "bytes": 2866599,
+      "sha256": "2190e090829da9a967c346a64a28fea2a7db6be28a7e11a67b8ad905e4c5f715"
+    },
+    "cpi": {
+      "url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv",
+      "file": "serie_ipc_divisiones.csv",
+      "downloaded_at": "2026-12-10T22:39:41+00:00",
+      "bytes": 1252806,
+      "sha256": "0776b25299b68f70496b6d717fd567becb26c4d2c018df1a82620cdd62546e9d"
+    },
+    "wage": {
+      "url": "https://apis.datos.gob.ar/series/api/series/?ids=149.1_TL_INDIIOS_OCTU_0_21&format=csv&start_date=2016-01-01&limit=1000",
+      "file": "indice_salarios.csv",
+      "downloaded_at": "2026-12-10T22:39:42+00:00",
+      "bytes": 2324,
+      "sha256": "9532f0f6d88baf77291fc0135b3ca72e4494ced8b611c3ee49e4e9bdd4b2e603"
+    }
+  },
+  "rent_quarter": "2026Q3",
+  "eph_quarter": "2026Q2",
+  "eph_income_months": [
+    "2026-03",
+    "2026-05"
+  ],
+  "cpi_last_month": "2026-10",
+  "wage_index_last_month": "2026-08",
+  "uprate_factor_eph_to_rent_quarter": 1.0858612263857084,
+  "uprate_factor_interview_months": 1.061500929281559,
+  "uprate_factor_wage_index": 1.1011844994942277,
+  "max_rent_share": 0.3,
+  "reference_unit": "2 rooms",
+  "reference_rent": 800094.0,
+  "reference_required_income": 2666980.0,
+  "caba_households_sample": 385,
+  "workers_sample": 581,
+  "median_household_income": 2388894.6980485586,
+  "median_renter_household_income": 2171722.452771417,
+  "p75_renter_household_income": 3746221.2310306937,
+  "median_main_job_income": 1628791.8395785626,
+  "renter_households": 473099.0,
+  "renter_households_sample": 146,
+  "share_meeting_rule": 0.33895019858422865,
+  "households_short": 312742.0,
+  "median_burden": 0.3684144808554933,
+  "annual_gap_pesos": 1501312972888.4114,
+  "avg_monthly_gap_per_short_household": 400040.3348682544,
+  "annual_gap_share_of_all_household_income": 0.031516366594139394,
+  "reference_income_gap_pct": 0.2280482695183108,
+  "median_renter_household_members": 4,
+  "median_renter_household_burden_own_size": 0.5747962859650873,
+  "rent_yoy_nominal_reference_unit": 0.294,
+  "cpi_yoy_rent_quarter": 0.3371724359286301,
+  "rent_yoy_real_reference_unit": -0.032286363948751284,
+  "real_wage_growth_12m": 0.014631220410761925,
+  "real_wage_growth_36m_annual": -0.0006927094290067881,
+  "annual_gap_share_of_caba_budget_2026": 0.08657358594266243,
+  "annual_gap_new_contracts_one_year_2y": 750656486444.2057,
+  "annual_gap_new_contracts_one_year_3y": 500437657629.47046,
+  "bootstrap": {
+    "median_renter_income": {
+      "low": 1954550.207494275,
+      "mid": 2171722.452771417,
+      "high": 2962229.4255802124
+    },
+    "share_meeting_rule": {
+      "low": 0.25222310061617753,
+      "mid": 0.33752012986766566,
+      "high": 0.4341982310788679
+    },
+    "annual_gap_pesos": {
+      "low": 1147532984748.1257,
+      "mid": 1501230576108.6716,
+      "high": 1882230443245.8923
+    },
+    "median_income_1_members": {
+      "low": 1520205.7169399918,
+      "mid": 1845964.0848557043,
+      "high": 2084853.55466056
+    },
+    "median_income_2_members": {
+      "low": 1844606.7583227223,
+      "mid": 2931825.3112414125,
+      "high": 3800514.2923499793
+    },
+    "median_income_3+_members": {
+      "low": 2134803.171074303,
+      "mid": 2962229.4255802124,
+      "high": 3637635.108392123
+    },
+    "share_reaching_1_room": {
+      "low": 0.4942068289900063,
+      "mid": 0.5905099898611222,
+      "high": 0.6809776341780261
+    },
+    "share_reaching_2_rooms": {
+      "low": 0.36504061240400343,
+      "mid": 0.45727464058645334,
+      "high": 0.5573695705495969
+    },
+    "share_reaching_3_rooms": {
+      "low": 0.07950657712553051,
+      "mid": 0.1482995763045917,
+      "high": 0.22757055361847991
+    }
+  }
+}
